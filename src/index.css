@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+  --font-telugu: "Noto Sans Telugu", system-ui, sans-serif;
+  --color-saffron-50: #fffbeb;
+  --color-saffron-100: #fef3c7;
+  --color-saffron-500: #f59e0b;
+  --color-saffron-600: #d97706;
+  --color-saffron-700: #b45309;
+  --color-terracotta-700: #991b1b;
+  --color-terracotta-800: #7f1d1d;
+  --color-terracotta-900: #450a0a;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f5ede2;
+}
+::-webkit-scrollbar-thumb {
+  background: #d8c2a7;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b89b7b;
+}
+
+/* Decorative subtle border motif */
+.ornate-border {
+  border-image: linear-gradient(to right, transparent, #e2cfb7, #b45309, #e2cfb7, transparent) 1;
+}

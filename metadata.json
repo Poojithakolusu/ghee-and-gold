@@ -1,0 +1,8 @@
+{
+  "name": "Ravi Raja Home Foods - Authentic Indian Sweets",
+  "description": "Authentic homemade Andhra and Indian sweets shop. Explore complete sweet encyclopedia without sign-in, order pure ghee delicacies, custom gift hampers, and Machilipatnam specialties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
